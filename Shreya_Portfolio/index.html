@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shreya's Portfolio</title>
+    
+    <link rel="stylesheet" href="css/style.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">Shreya S Karkera</a>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#certifications">Certifications</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero-section">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h4>Hello, It's Me</h4>
+                <h1>Shreya S Karkera</h1>
+                <h3>And I'm a <span class="highlight">Frontend Developer</span></h3>
+                <p>
+                    As a passionate developer, I am eager to apply my technical skills to drive real results and make a meaningful impact in a dynamic environment.
+                </p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-github"></i></a>
+                </div>
+                <a href="images/4CB22CS122_Shreya.pdf" class="btn" download>Download CV</a>
+            </div>
+            <div class="hero-image">
+                <img src="images/shreya-profile.jpg" alt="Shreya S Karkera profile picture">
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about-section">
+        <div class="about-container">
+            <div class="about-text">
+                <h2>A Little About Me</h2>
+                <p class="about-subheading">A Frontend Developer eager to make an impact.</p>
+                <p>
+                    Seeking to apply my technical skills to drive real results, eager to contribute effectively, learn, and make a meaningful impact in a dynamic environment.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills-section">
+        <h2>Skills</h2>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <h3>Programming Languages</h3>
+                <ul>
+                    <li>C</li>
+                </ul>
+            </div>
+            <div class="skill-card">
+                <h3>Front-End Development</h3>
+                <ul>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                </ul>
+            </div>
+            <div class="skill-card">
+                <h3>Back-End Development</h3>
+                <ul>
+                    <li>MongoDB</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="education" class="education-section">
+        <h2>Education</h2>
+        <div class="education-container">
+            <div class="education-box">
+                <h4>Bachelor of Engineering</h4>
+                <p>Canara Engineering College, Mangalore</p>
+                <span class="education-info">CGPA: 8.01 (Present)</span>
+                <span class="education-info">Present-2026</span>
+            </div>
+            <div class="education-box">
+                <h4>Pre-University College</h4>
+                <p>Besant National PU College, Mangalore</p>
+                <span class="education-info">Percentage: 75.45%</span>
+                <span class="education-info">2022</span>
+            </div>
+            <div class="education-box">
+                <h4>Secondary Education</h4>
+                <p>Vidya Higher Primary School, Mangalore</p>
+                <span class="education-info">Percentage: 88.88%</span>
+                <span class="education-info">2020</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects-section">
+        <h2>Projects</h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <h3>LETTER AND RESUME GENERATOR</h3>
+                <p>
+                    A web-based system to automate the creation of professional documents like resumes, letters, and bonafide certificates.
+                </p>
+                <div class="project-links">
+                    <a href="#" class="link-button">Live Demo</a>
+                    <a href="#" class="link-button">GitHub</a>
+                </div>
+            </div>
+             <div class="project-card">
+                <h3>STUDENT MANAGEMENT SYSTEM</h3>
+                <p>
+                    A full-stack application for managing student data, including enrollment, grades, and attendance. It provides a user-friendly interface for administrators to efficiently handle student records.
+                </p>
+                <div class="project-links">
+                    <a href="#" class="link-button">Live Demo</a>
+                    <a href="#" class="link-button">GitHub</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="certifications" class="certifications-section">
+        <h2>Certifications and Training</h2>
+        <div class="cert-item">
+            <p>Successfully completed HTML/CSS course through the Spoken Tutorial Project, IIT Bombay</p>
+        </div>
+        <div class="cert-item">
+            <p>Participated in training sessions to develop core skills.</p>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <h2>Contact Me</h2>
+        <form class="contact-form" action="https://formspree.io/f/xanbzzgz" method="POST">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Shreya S Karkera. All rights reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
